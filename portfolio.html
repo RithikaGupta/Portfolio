@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sam's Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            position: relative;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .navbar {
+            background-color: #343a40 !important;
+        }
+
+        .navbar a {
+            color: #fff !important;
+        }
+
+        .header {
+            background: linear-gradient(to right, #007bff, #6610f2);
+            padding: 120px 0;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target="#navbar-example" data-offset="70">
+
+    <!-- 🌟 NAVIGATION BAR -->
+    <nav id="navbar-example" class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <a class="navbar-brand" href="#">Sam's Portfolio</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <header id="home" class="header">
+        <div class="container">
+            <h1>Welcome to Sam's Portfolio</h1>
+            <p>A story of a boy who wanted his own website—now we are building it!</p>
+        </div>
+    </header>
+    <section id="about">
+        <div class="container">
+            <h2 class="text-center">About Sam</h2>
+            <p class="mt-4 text-center">
+                There was a boy named Sam.
+                He dreamed of having his own portfolio website to show his creativity and skills.
+                You are now helping Sam bring this dream to life by creating a beautiful webpage.
+            </p>
+        </div>
+    </section>
+    <section id="services" class="bg-light">
+        <div class="container">
+            <h2 class="text-center">Services</h2>
+
+            <div class="row mt-4">
+
+                <div class="col-md-4">
+                    <div class="card p-3 shadow-sm">
+                        <h4 class="text-center">Web Design</h4>
+                        <p>Sam creates clean and modern web designs using HTML, CSS, and Bootstrap.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card p-3 shadow-sm">
+                        <h4 class="text-center">Development</h4>
+                        <p>Sam builds responsive websites that work on phones, tablets, and desktops.</p>
+                    </div>
+                </div>
+
+                        <h4 class="text-center">Problem Solving</h4>
+                        <p>Sam enjoys solving coding challenges and improving websites for users.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="text-center">Contact</h2>
+            <p class="text-center mt-4">
+                Want to reach Sam?
+                Email him at <strong>sam@example.com</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
